@@ -1,0 +1,18 @@
+{
+  "Model": "Supervised T5 (Phase 2)",
+  "ROUGE-1": 0.2448,
+  "ROUGE-2": 0.069,
+  "ROUGE-L": 0.1784,
+  "METEOR": 0.2152,
+  "BERTScore": 0.8755,
+  "CosineSim": 0.5197,
+  "CategoryAccuracy": 0.6681,
+  "Diversity": 0.0291,
+  "Novelty": 0.036,
+  "PerIntentCA": {
+    "Informative": 0.178,
+    "Denouncing": 0.5054,
+    "Positive": 0.996,
+    "Questioning": 0.9973
+  }
+}

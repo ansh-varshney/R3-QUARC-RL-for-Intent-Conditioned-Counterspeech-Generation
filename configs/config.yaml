@@ -1,0 +1,46 @@
+# ── Data ──────────────────────────────────────────────────────────────────────
+data:
+  train_path: data/intentconan_train.csv
+  val_path:   data/intentconan_validation.csv
+  test_path:  data/intentconan_test.csv
+  max_input_length:  128
+  max_target_length: 128
+
+# ── Intents ───────────────────────────────────────────────────────────────────
+intents:
+  labels:  ["Informative", "Questioning", "Denouncing", "Positive"]
+  num_intents: 4
+
+# ── Actor (T5-small) ──────────────────────────────────────────────────────────
+actor:
+  model_name: t5-small
+  batch_size: 16
+  epochs: 20
+  lr: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+
+# ── Critic (DistilBERT) ───────────────────────────────────────────────────────
+critic:
+  model_name: distilbert-base-uncased
+  batch_size: 32
+  epochs: 10
+  lr: 2.0e-5
+  weight_decay: 0.01
+
+# ── RL Fine-tuning ────────────────────────────────────────────────────────────
+rl:
+  epochs: 5
+  batch_size: 8
+  lr: 1.0e-5
+  gamma: 0.99
+  intent_reward_weight: 0.6
+  semantic_reward_weight: 0.3
+  toxicity_penalty_weight: 0.1
+  supervised_loss_weight: 0.3   # mixed with RL loss to prevent forgetting
+
+# ── Outputs ───────────────────────────────────────────────────────────────────
+outputs:
+  checkpoint_dir: outputs/checkpoints
+  results_dir:    outputs/results

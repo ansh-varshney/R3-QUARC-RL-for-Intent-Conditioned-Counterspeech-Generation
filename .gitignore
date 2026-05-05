@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model checkpoints (large binary files — store on Kaggle/HuggingFace Hub)
+outputs/checkpoints/
+
+# Raw prediction pickle files (derived outputs, regenerate from checkpoints)
+outputs/results/*.pkl
+
+# Jupyter runtime
+.ipynb_checkpoints/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Claude Code settings
+.claude/
+
+# PDF papers (not project code)
+*.pdf
+
+# Secrets / env files
+.env
+*.env

@@ -1,0 +1,18 @@
+{
+  "Model": "R3-QUARC (RL Fine-tuned)",
+  "ROUGE-1": 0.151,
+  "ROUGE-2": 0.0304,
+  "ROUGE-L": 0.1294,
+  "METEOR": 0.132,
+  "BERTScore": 0.8523,
+  "CosineSim": 0.4038,
+  "CategoryAccuracy": 0.9764,
+  "Diversity": 0.0297,
+  "Novelty": 0.0242,
+  "PerIntentCA": {
+    "Informative": 0.9063,
+    "Denouncing": 1.0,
+    "Positive": 1.0,
+    "Questioning": 1.0
+  }
+}

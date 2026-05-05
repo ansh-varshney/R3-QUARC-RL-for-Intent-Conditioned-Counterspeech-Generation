@@ -1,0 +1,42 @@
+{
+  "overall_accuracy": 0.857623695725345,
+  "per_intent": {
+    "Informative": {
+      "precision": 0.7426108374384236,
+      "recall": 0.8072289156626506,
+      "f1-score": 0.7735728030788968,
+      "support": 747.0
+    },
+    "Questioning": {
+      "precision": 0.9581699346405229,
+      "recall": 0.9892037786774629,
+      "f1-score": 0.9734395750332006,
+      "support": 741.0
+    },
+    "Denouncing": {
+      "precision": 0.9201183431952663,
+      "recall": 0.8382749326145552,
+      "f1-score": 0.8772919605077574,
+      "support": 742.0
+    },
+    "Positive": {
+      "precision": 0.8217270194986073,
+      "recall": 0.796221322537112,
+      "f1-score": 0.8087731322823852,
+      "support": 741.0
+    },
+    "accuracy": 0.857623695725345,
+    "macro avg": {
+      "precision": 0.860656533693205,
+      "recall": 0.8577322373729452,
+      "f1-score": 0.85826936772556,
+      "support": 2971.0
+    },
+    "weighted avg": {
+      "precision": 0.8604381518796651,
+      "recall": 0.857623695725345,
+      "f1-score": 0.8581047239035816,
+      "support": 2971.0
+    }
+  }
+}

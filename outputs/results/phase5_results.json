@@ -1,0 +1,64 @@
+{
+  "paper_baselines": {
+    "BART": {
+      "Model": "BART (Paper baseline)",
+      "ROUGE-1": 0.17,
+      "ROUGE-2": 0.04,
+      "ROUGE-L": 0.16,
+      "METEOR": 0.16,
+      "BERTScore": 0.87,
+      "CosineSim": 0.72,
+      "CategoryAccuracy": 0.65,
+      "Diversity": 0.42,
+      "Novelty": 0.62
+    },
+    "QUARC": {
+      "Model": "QUARC (Paper)",
+      "ROUGE-1": 0.25,
+      "ROUGE-2": 0.08,
+      "ROUGE-L": 0.24,
+      "METEOR": 0.22,
+      "BERTScore": 0.89,
+      "CosineSim": 0.77,
+      "CategoryAccuracy": 0.7,
+      "Diversity": 0.68,
+      "Novelty": 0.67
+    }
+  },
+  "supervised_t5": {
+    "Model": "Supervised T5 (Phase 2)",
+    "ROUGE-1": 0.2448,
+    "ROUGE-2": 0.069,
+    "ROUGE-L": 0.1784,
+    "METEOR": 0.2152,
+    "BERTScore": 0.8755,
+    "CosineSim": 0.5197,
+    "CategoryAccuracy": 0.6681,
+    "Diversity": 0.0291,
+    "Novelty": 0.036,
+    "PerIntentCA": {
+      "Informative": 0.178,
+      "Denouncing": 0.5054,
+      "Positive": 0.996,
+      "Questioning": 0.9973
+    }
+  },
+  "r3_quarc_rl": {
+    "Model": "R3-QUARC (RL Fine-tuned)",
+    "ROUGE-1": 0.151,
+    "ROUGE-2": 0.0304,
+    "ROUGE-L": 0.1294,
+    "METEOR": 0.132,
+    "BERTScore": 0.8523,
+    "CosineSim": 0.4038,
+    "CategoryAccuracy": 0.9764,
+    "Diversity": 0.0297,
+    "Novelty": 0.0242,
+    "PerIntentCA": {
+      "Informative": 0.9063,
+      "Denouncing": 1.0,
+      "Positive": 1.0,
+      "Questioning": 1.0
+    }
+  }
+}
